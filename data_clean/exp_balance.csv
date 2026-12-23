@@ -1,0 +1,6 @@
+check,p_value,detail
+SRM chi-sq (50/50),0.33887923920748797,21098 vs 20902
+City split chi-sq,0.4924894781041237,
+Pre-launch orders/customer t-test,0.8256813902954211,3.408 vs 3.414
+Signup date t-test,0.00884553038626556,201.4 vs 198.4 days since 2025-06-30
+Pre-launch order-count distribution KS,0.1822578879316724,

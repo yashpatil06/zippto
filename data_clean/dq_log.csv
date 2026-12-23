@@ -1,0 +1,8 @@
+issue,rows_affected,fix,rows_before,rows_after,note
+Raw load,0,none,340249,340249,
+"City spelled 13 ways (Bombay, BLR, Bangalore, Gurgaon, Hyd, lowercase, trailing spaces)",102359,strip + lowercase + alias map to 4 canonical cities,340249,340249,distinct values 13 -> 4
+"Mixed time zones: legacy_pos stamped UTC (Z), app stamped IST",102224,legacy_pos +5:30 -> IST; all analysis in IST,340249,340249,"17710 legacy rows change night(00-04)/day band, 10423 change calendar date"
+"Test/QA orders (customer C_TEST_QA, T-ids, GMV=1)",917,drop,340249,339332,
+Duplicate order_id (double-logged; identical after UTC->IST fix),3685,keep 1 row per order_id (prefer app),339332,335647,3685 ids duplicated; max distinct values per column within a dup group = 1
+"Refunds stored as separate negative-GMV rows (""-R"" ids, +6h timestamp)",10005,fold into parent order as refund_amt/is_refunded; not counted as orders; hour/date of parent used,335647,325642,orphan refunds (no parent): 0; refund rows are partial (mean 337 vs parent GMV)
+CANCELLED orders (no delivery time),8661,kept in file with flag; excluded from orders/GMV/margin; cancel rate reported separately,325642,325642,

@@ -1,0 +1,7 @@
+,0
+Base case,-24.36
+"Refund = full goods loss (100% of refunded GMV, not just 22% margin)",-34.44
+Ignore refunds entirely,-21.52
+No store cost (marginal view),45.87
+Ignore discounts (promo funded by brand),-21.98
+Fee 25 for everyone (counterfactual: no free group),-10.94
