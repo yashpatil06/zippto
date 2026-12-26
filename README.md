@@ -30,19 +30,13 @@
 | `run_all.py` | Runs every step in order |
 
 ## How to run it
-
-1. Download the data from  
-   https://github.com/neeraj0786/aiopen-r2-datasets/releases/download/v1/zippto_night_owl_v1.zip  
-   and unzip the 7 files into a folder called `raw/`.
-2. Install and run:
+ Install and run:
 
 ```
 pip install -r requirements.txt
 python run_all.py
 streamlit run dashboard/app.py
 ```
-
-You can open the dashboard without step 1, because its data file is already in the repo.
 
 ## What I cleaned
 
