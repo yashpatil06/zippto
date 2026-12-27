@@ -7,7 +7,7 @@
 | What | Link |
 |---|---|
 | Report (PDF) | <paste GitHub link to outputs/Zippto_Night_Owl_Report.pdf> |
-| CFO memo, 1 page (PDF) | <paste GitHub link to outputs/CFO_memo.pdf> |
+| CFO memo, 1 page (PDF) |(https://github.com/yashpatil06/zippto/blob/f4613f60fb3eb15dd0d12e4ef26c69282ae98466/outputs/CFO_memo.pdf) |
 | Live dashboard | <paste Streamlit link> |
 
 ## What I found
