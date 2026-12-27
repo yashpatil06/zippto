@@ -6,9 +6,9 @@
 
 | What | Link |
 |---|---|
-| Report (PDF) | <paste GitHub link to outputs/Zippto_Night_Owl_Report.pdf> |
+| Report (PDF) | https://github.com/yashpatil06/zippto/blob/9589de1b9e99a2368f1c2a09a371abe6ace082af/outputs/Zippto_Night_Owl_Report.pdf |
 | CFO memo, 1 page (PDF) |(https://github.com/yashpatil06/zippto/blob/f4613f60fb3eb15dd0d12e4ef26c69282ae98466/outputs/CFO_memo.pdf) |
-| Live dashboard | <paste Streamlit link> |
+| Live dashboard | (https://zippto-dataanalysis.streamlit.app/) |
 
 ## What I found
 
